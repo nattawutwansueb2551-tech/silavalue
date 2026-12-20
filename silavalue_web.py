@@ -353,7 +353,7 @@ def image_urls(mode):
     urls = {}
     for key, name in image_list().items():
         if done[key] and mode == "static":
-            urls[key] = "/app/static/" + key + ".jpg"
+            urls[key] = "app/static/" + key + ".jpg"
         elif done[key] and mode == "file":
             urls[key] = "static/" + key + ".jpg"
         elif done[key]:
